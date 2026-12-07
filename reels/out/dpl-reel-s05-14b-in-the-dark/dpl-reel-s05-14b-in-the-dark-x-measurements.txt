@@ -1,0 +1,6 @@
+frames            240   duration 8.000s
+opening brightness 48
+opening contrast   72
+motion, first sec  5.73
+motion, whole reel 3.62
+loop delta         1.86
